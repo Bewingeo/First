@@ -1,1 +1,1 @@
-print("hello world and stanford")
+print("hello world from github")
